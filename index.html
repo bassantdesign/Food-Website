@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Website</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/slick.css">
+    <link rel="stylesheet" href="css/slick-theme.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Start Navbar Section -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">
+                <img src="images/logo.png" alt="logoImg">
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#shop">Shop</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#trendy">Trendy</a>
+                </li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                    Recipes
+                </a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="details.html?type=lemon">lemon</a></li>
+                    <li><a class="dropdown-item" href="details.html?type=mango">mango</a></li>
+                    <li><a class="dropdown-item" href="details.html?type=orange">orange</a></li>
+                    <li><a class="dropdown-item" href="details.html?type=watermelon">watermelon</a></li>
+                    <li><hr class="dropdown-divider"></li>
+                    <li><a class="dropdown-item" href="details.html?type=peach">peach</a></li>
+                    <li><a class="dropdown-item" href="details.html?type=popcorn">popcorn</a></li>
+                    <li><a class="dropdown-item" href="details.html?type=sausage">sausage</a></li>
+                </ul>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#blog">Blogs</a>
+                </li>
+                <li class="nav-item">
+                <a class="nav-link" href="#gallery">Gallery</a>
+                </li>
+            </ul>
+            <form class="d-flex" role="search">
+                <button class="btn btn-primary" type="submit">Subscribe</button>
+            </form>
+            </div>
+        </div>
+    </nav>
+    <!-- End Navbar Section -->
+
+    <!-- Start Home Section -->
+    <header class="vh-100" id="home">
+        <div class="layer h-100 d-flex justify-content-center align-items-center">
+            <div class="container">
+                <div class="content text-center text-white rounded-1">
+                    <div class="divider"></div>
+                    <h1>Delicious Dishes <br> <span> For Food Lovers </span></h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum, reiciendis,<br>
+                        ratione labore itaque nisi reprehenderit neque quae corporis <br>
+                        officiis at voluptatum id repudiandae maiores in assumenda? Nemo officiis sequi unde?</p>
+
+                    <button class="btn btn-secondary"> Explore Receipes <i class="fa-solid fa-arrow-right"></i> </button>
+                   
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- End Home Section -->
+
+    <!-- Start Shop Section -->
+    <div id="shop">
+        <div class="container">
+            <div class="shop-content">
+                <div class="divider"></div>
+                <h2 class="text-center">Check Our <span>Shop</span></h2>
+            </div>
+            <div class="shop-img pt-2">
+                <div class="row">
+                    <div class="col-lg-2">
+                        <div class="recipe-pizza">
+                            <a href="details.html?type=pizza">
+                                <img class="w-100 rounded-circle" src="images/pizza.jpg" alt="">
+                            </a>
+                            <h3 class="text-center pt-3">Pizza</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="recipe-pasta">
+                            <a href="details.html?type=pasta">
+                                <img class="w-100 rounded-circle" src="images/pasta.jpg" alt="">
+                            </a>
+                            <h3 class="text-center pt-3">Pasta</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="recipe-steak">
+                            <a href="details.html?type=steak">
+                                <img class="w-100 rounded-circle" src="images/steak.jpg" alt="">
+                            </a>
+                            <h3 class="text-center pt-3">Steak</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="recipe-seafood">
+                            <a href="details.html?type=seafood">
+                                <img class="w-100 rounded-circle" src="images/seafood.jfif" alt="">
+                            </a>
+                            <h3 class="text-center pt-3">Seafood</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="recipe-salad">
+                            <a href="details.html?type=salad">
+                                <img class="w-100 rounded-circle" src="images/salad.jpg" alt="">
+                            </a>
+                            <h3 class="text-center pt-3">Salad</h3>
+                        </div>
+                    </div>
+                    <div class="col-lg-2">
+                        <div class="recipe-chips">
+                            <a href="details.html?type=fries">
+                                <img class="w-100 rounded-circle" src="images/fries.jpg" alt="">
+                            </a>
+                            <h3 class="text-center pt-3">Chips</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Shop Section -->
+
+    <!-- Start Trendy Section -->
+    <div id="trendy">
+        <div class="container">
+            <div class="trendy-content">
+                <div class="divider"></div>
+                <h2 class="text-center">Trendy <span>Recipes</span></h2>
+            </div>
+            <div class="trendy-image">
+                <div class="row">
+                    <div class="slickSlider">
+                        <div class="col-lg-4">
+                            <div class="carousel-item active text-center" data-bs-interval="10000">
+                                <a href="details.html?type=chicken">
+                                    <img src="images/chicken.jpg" class="d-block w-100 pb-3 pt-3">
+                                </a>
+                                <h4>Chicken Fajita</h4>
+                                <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius harum dolore</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="carousel-item active text-center" data-bs-interval="10000">
+                                <a href="details.html?type=toast">
+                                    <img src="images/toast.jpg" class="d-block w-100 pb-3 pt-3">
+                                </a>
+                                <h4>Toast</h4>
+                                <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius harum dolore</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="carousel-item active text-center" data-bs-interval="10000">
+                                <a href="details.html?type=champ">
+                                    <img src="images/champ.jpg" class="d-block w-100 pb-3 pt-3">
+                                </a>
+                                <h4>champ</h4>
+                                <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius harum dolore</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="carousel-item active text-center" data-bs-interval="10000">
+                                <img src="images/crispy baked.jpg" class="d-block w-100 pb-3 pt-3">
+                                <h4>crispy baked</h4>
+                                <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius harum dolore</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="carousel-item active text-center" data-bs-interval="10000">
+                                <img src="images/molten cake.jpg" class="d-block w-100 pb-3 pt-3">
+                                <h4>molten cake</h4>
+                                <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius harum dolore</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="carousel-item active text-center" data-bs-interval="10000">
+                                <img src="images/San-Sebastian-Cheesecake-18.jpg" class="d-block w-100 pb-3 pt-3">
+                                <h4>san sebastian cake</h4>
+                                <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius harum dolore</p>
+                            </div>
+                        </div>
+                        <div class="col-lg-4">
+                            <div class="carousel-item active text-center" data-bs-interval="10000">
+                                <a href="details.html?type=chocolate">
+                                    <img src="images/chocolate.png" class="d-block w-100 pb-3 pt-3">
+                                </a>
+                                <h4>chocolate</h4>
+                                <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem eius harum dolore</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Trendy Section -->
+
+    <!-- Start Blog Section -->
+    <div id="blog">
+        <div class="container">
+            <div class="blog-content">
+                <div class="shape"></div>
+                <div class="row">
+                    <div class="col-lg-3">
+                        <div class="content">
+                            <h2 class="text-left pt-4"><span>Recipe</span> Blogs</h2>
+                        </div>
+                    </div>
+                    <div class="col-lg-3">
+                    </div>
+                    <div class="col-lg-3">
+                    </div>
+                    <div class="col-lg-3">
+                        <div class="blog-button pt-4">
+                            <button class="btn btn-primary rounded-4"> View More </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="blog-image">
+                <div class="row">
+                    <div class="col-lg-7">
+                        <div class="blog-collection pt-4">
+                            <img src="images/food3.jpg" class="w-100 pb-3 rounded-4" alt="">
+                            <h3 class="h6">November 16, 2016</h3>
+                            <h2>Our Receipes Blog</h2>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cumque perferendis quasi obcaecati placeat consequatur delectus architecto a? Est a veritatis ad, repellat quasi odio. Earum aperiam rem illum aut? Consectetur?</p>
+
+                        </div>
+                    </div>
+                    <div class="col-lg-5">
+                        <div class="blog-collection-image pt-4">
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="blog-img">
+                                        <a href="details.html?type=chili">
+                                        <img src="images/food1.jpg" alt="" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="blog-caption pt-3">
+                                        <h3 class="h6">Aug 27, 2019</h3>
+                                        <button class="btn btn-primary rounded-4">Breakfast</button>
+                                        <h2 class="h4">Hot Meatloaf</h2>
+                                        <p>Lorem ipsum dolor sit.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blog-collection-image pt-3">
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="blog-img">
+                                        <a href="details.html?type=chickpea">
+                                        <img src="images/food2.jfif" alt="" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="blog-caption pt-3">
+                                        <h3 class="h6">May 16, 2005</h3>
+                                        <button class="btn btn-primary rounded-4">Launch</button>
+                                        <h2 class="h4">Instant Pot Pulled</h2>
+                                        <p>Lorem ipsum dolor sit.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="blog-collection-image pt-3">
+                            <div class="row">
+                                <div class="col-lg-6">
+                                    <div class="blog-img">
+                                        <a href="details.html?type=pomegranate">
+                                        <img src="images/food4.jpeg" alt="" class="w-100 rounded-4">
+                                        </a>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <div class="blog-caption pt-3">
+                                        <h3 class="h6">Nov 22, 2006</h3>
+                                        <button class="btn btn-primary rounded-4">dinner</button>
+                                        <h2 class="h4">Best Grill Salmon</h2>
+                                        <p>Lorem ipsum dolor sit.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Blog Section -->
+
+    <!-- Start Gallery Section -->
+    <div id="gallery">
+        <div class="container">
+            <div class="gallery-content">
+                <h2 class="text-center"><span> Our </span> Gallery </h2>
+            </div>
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="gallery-image pt-4">
+                        <a href="details.html?type=strawberry">
+                        <img src="images/strawberry.jpg" class="w-100 rounded-4" alt="">
+                        </a>
+                        <button class="btn btn-primary rounded-4">26 Recipes</button>
+                    </div>
+                    <div class="gallery-caption pt-4 text-center">
+                        <h2>Exquisite Strawberry</h2>
+                        <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="gallery-image pt-4">
+                        <a href="details.html?type=ice cream">
+                        <img src="images/ice cream.jpg" class="w-100 rounded-4" alt="">
+                        </a>
+                        <button class="btn btn-primary rounded-4">70 Recipes</button>
+                    </div>
+                    <div class="gallery-caption pt-4 text-center">
+                        <h2>Exquisite ice cream</h2>
+                        <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="gallery-image pt-4">
+                        <a href="details.html?type=cake">
+                        <img src="images/cake.jpg" class="w-100 rounded-4" alt="">
+                        </a>
+                        <button class="btn btn-primary rounded-4">101 Recipes</button>
+                    </div>
+                    <div class="gallery-caption pt-4 text-center">
+                        <h2>Exquisite cake</h2>
+                        <p> <span class="fw-bold">Ingredients:</span> Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End Gallery Section -->
+
+    <!-- Start subscribe Section -->
+    <div id="subscribe">
+        <div class="container">
+            <div class="subscribe-content text-center">
+                <div class="divider"></div>
+                <h2 class="text-center"><span>Get a Subscription</span> to Rosalie's Sweets! </h2>
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+                    Laboriosam fugit excepturi labore voluptatem voluptatum suscipit illum, repellendus alias quisquam consequuntur,
+                     quaerat eligendi sunt totam quis numquam necessitatibus magnam officiis nisi.
+                    Lorem, ipsum dolor sit amet consectetur adipisicing elit. 
+                    Laboriosam fugit excepturi labore voluptatem voluptatum suscipit illum, repellendus alias quisquam consequuntur,
+                    quaerat eligendi sunt totam quis numquam necessitatibus magnam officiis nisi.
+                </p>
+                <form class="d-flex w-50 m-auto pb-4" role="search">
+                <input class="form-control me-2 rounded-4" type="search" placeholder="Email here" aria-label="Search"/>
+                <button class="btn btn-success rounded-4" type="submit">Subscribe</button>
+                </form>
+                <input type="checkbox" id="subscribe" name="subscribe" checked />
+                <label for="subscribe">By subscribing, I Consent to receiving emails.</label>
+            </div>
+        </div>
+    </div>
+    <!-- End subscribe Section -->
+
+    <!-- Start footer Section -->
+    <div id="footer">
+        <div class="container">
+            <div class="footer-image d-flex justify-content-center align-content-center">
+                <img src="images/logo.png" alt="">
+            </div>
+            <p class="text-center w-25 m-auto pt-2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet quia laborum unde</p>
+            <div class="footer-icon text-center py-4">
+                <i class="fa-brands fa-facebook-f px-2 py-2"></i>
+                <i class="fa-brands fa-twitter p-2"></i>
+                <i class="fa-brands fa-linkedin-in p-2"></i>
+                <i class="fa-brands fa-dribbble p-2"></i>
+            </div>
+            <div class="footer-content">
+                <hr>
+                <ul class="nav justify-content-center">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#">Receipes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Learn/How-to</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Seasonal Sensations</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Shops</a>
+                    </li>
+                </ul>
+                <hr>
+            </div>
+            <div class="row">
+                <div class="col-lg-9">
+                    <div class="footer-caption">
+                        <p>@Copyright.2022</p>
+                    </div>
+                </div>
+                <div class="col-lg-3">
+                    <ul class="nav justify-content-center">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="#">Terms and Condition</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Privacy Policy</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- End footer Section -->
+ 
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!-- <script type="text/javascript" src="//code.jquery.com/jquery-1.11.0.min.js"></script> -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/main.js"></script>   
+</body>
+</html>

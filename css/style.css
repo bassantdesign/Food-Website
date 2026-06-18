@@ -1,0 +1,197 @@
+/* Start Global Section */
+.divider {
+  width: 200px;
+  height: 1px;
+  background: #d9a38c;
+  position: relative;
+  margin: 20px auto;
+}
+
+.divider::after,
+.shape::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  background: #d9a38c;
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.shape {
+  width: 200px;
+  height: 1px;
+  background: #d9a38c;
+  position: relative;
+}
+/* End Global Section */
+
+/* Start Navbar Section */
+.navbar .nav-link:hover{
+    color: #f06632;
+}
+nav img{
+    width: 50px;
+}
+.btn-primary{
+    background-color: #29508e;
+    border-color: #29508e;
+}
+/* End Navbar Section */
+
+/* Start Home Section */
+#home{
+    background-image: url(../images/header.jpg);
+    background-size: cover;
+    background-position: center;
+}
+#home .layer{
+    background-color: rgba(0, 0, 0, 0.6);
+}
+#home .container{
+    width: 50%;
+    margin: auto;
+}
+#home .content{
+    background-color: #fff;
+    padding: 20px 0;
+}
+#home .content h1{
+    color: #c26b4a;
+}
+#home .content h1 span{
+    color: black;
+}
+#home .content p{
+    color: #847c7c;
+    font-size: 13px;
+    font-weight: bold;
+}
+#home .content .btn-secondary{
+    background-color: #f06632;
+    border-color: #f06632;
+}
+/* End Home Section */
+
+/* Start Shop Section */
+#shop{
+    padding: 20px 0;
+    background-color: #fafafa;
+}
+#shop .shop-content span{
+    color: #c26b4a;
+}
+#shop h3{
+    color: #666868;
+}
+/* End Shop Section */
+
+/* Start Trendy Section */
+#trendy{
+    padding: 20px 0; 
+}
+#trendy .trendy-content span{
+    color: #c26b4a;
+}
+#trendy .carousel-item p{
+    color: #a6a6a6;
+}
+#trendy .carousel-item p span{
+    color: #000;
+}
+.slickSlider {
+    overflow: hidden;
+}
+/* End Trendy Section */
+
+/* Start Blog Section */
+#blog{
+    padding: 20px 0;
+    background-color: #fafafa;
+}
+#blog .blog-content span{
+    color: #c26b4a;
+}
+#blog .blog-content button{
+    background-color: #29508e;
+    border-color: #29508e;
+}
+#blog .blog-collection h3,
+#blog .blog-collection p{
+   color: #847c7c; 
+}
+#blog .blog-caption button{
+    background-color: #daefc6;
+    border-color: #daefc6;
+    color: #000;
+}
+/* End Blog Section */
+
+/* Start Gallery Section */
+#gallery{
+    padding: 20px 0;  
+}
+#gallery .gallery-caption p{
+    color: #a6a6a6;
+}
+#gallery .gallery-caption p span{
+    color: #000;
+}
+#gallery .gallery-content span{
+    color: #c26b4a;
+}
+#gallery .gallery-image button{
+    background-color: #29508e;
+    border-color: #29508e;
+}
+.gallery-image {
+  position: relative;
+}
+.gallery-image button {
+  position: absolute;
+  top: 35px;
+    right: -40px;
+  transform: translateX(-50%);
+}
+/* End Gallery Section */
+
+/* Start subscribe Section */
+#subscribe{
+    padding: 20px 0;
+    background-color: #fafafa; 
+}
+#subscribe .subscribe-content span{
+    color: #c26b4a;
+}
+#subscribe .subscribe-content p{
+    color: #a6a6a6;
+}
+#subscribe .btn-success{
+    background-color: #f06632;
+    border-color: #f06632;
+}
+/* End subscribe Section */
+
+/* Start footer Section */
+#footer{
+    padding: 20px 0;
+    background-color: #29508e;
+    color: #fff;
+}
+.footer-image img{
+    width: 80px;
+    height: 80px;
+}
+.footer-icon i{
+    border: 2px solid #f06632;
+    background-color: #f06632;
+    border-radius: 50%;
+}
+#footer ul .nav-link{
+    color: #fff;
+}
+#footer ul .nav-link:hover{
+    color: #f06632;
+}
+/* End footer Section */
